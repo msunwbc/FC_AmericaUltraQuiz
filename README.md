@@ -1,3 +1,5 @@
+<img width="996" height="940" alt="螢幕擷取畫面 2026-12-12 035546" src="https://github.com/user-attachments/assets/58cf363d-ea50-4d78-ad20-6e4f68553a15" />
+
 1991 アメリカ横断ウルトラクイズ 史上最大の戦い<br />
 America Oudan Ultra Quiz Shijou Saidai no Tatakai <br />
 2026 繁體中文版<br />
