@@ -21,3 +21,4 @@ America Oudan Ultra Quiz Shijou Saidai no Tatakai <br />
 <img width="300" height="240" alt="螢幕擷取畫面 2026-12-12 125450" src="https://github.com/user-attachments/assets/b559553d-8744-4e2c-ae55-5f40efc82cb1" />
 <img width="300" height="240" alt="螢幕擷取畫面 2026-12-12 125433" src="https://github.com/user-attachments/assets/e3de9c9c-af3e-48ba-95ee-c9cfd5c4d913" />
 <img width="300" height="240" alt="螢幕擷取畫面 2026-12-12 125415" src="https://github.com/user-attachments/assets/2494b66e-226a-4b4c-9967-1db639d63402" />
+<img width="600" height="480" alt="螢幕擷取畫面 2026-12-12 131516" src="https://github.com/user-attachments/assets/36b7716a-fa81-43ec-8cdc-8e9aa53f5880" />
