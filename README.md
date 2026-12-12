@@ -1,4 +1,4 @@
-<img width="580" height="480" alt="螢幕擷取畫面 2026-12-12 035546" src="https://github.com/user-attachments/assets/58cf363d-ea50-4d78-ad20-6e4f68553a15" />
+<img width="590" height="480" alt="螢幕擷取畫面 2026-12-12 035546" src="https://github.com/user-attachments/assets/58cf363d-ea50-4d78-ad20-6e4f68553a15" />
 
 1991 アメリカ横断ウルトラクイズ 史上最大の戦い<br />
 America Oudan Ultra Quiz Shijou Saidai no Tatakai <br />
@@ -13,6 +13,8 @@ America Oudan Ultra Quiz Shijou Saidai no Tatakai <br />
 <img width="300" height="240" alt="螢幕擷取畫面 2026-12-12 125740" src="https://github.com/user-attachments/assets/6d230b9d-f8a5-4c9c-8e52-1d34f91ef171" />
 <img width="300" height="240" alt="螢幕擷取畫面 2026-12-12 125720" src="https://github.com/user-attachments/assets/7a14ec77-cf66-40b9-9699-913cce7cae7a" />
 <img width="300" height="240" alt="螢幕擷取畫面 2026-12-12 125651" src="https://github.com/user-attachments/assets/30569965-bfaf-4748-9a60-f9a784919519" />
+<img width="300" height="240" alt="螢幕擷取畫面 2026-12-12 130632" src="https://github.com/user-attachments/assets/ec9e0c67-765a-48d5-827c-7ce83c70a45d" />
+
 <img width="300" height="240" alt="螢幕擷取畫面 2026-12-12 125551" src="https://github.com/user-attachments/assets/0382b9be-4958-41a4-8357-0c24bf4c4892" />
 <img width="300" height="240" alt="螢幕擷取畫面 2026-12-12 125517" src="https://github.com/user-attachments/assets/ab1ff915-08e3-45ae-a0c7-c3c857b62b64" />
 <img width="300" height="240" alt="螢幕擷取畫面 2026-12-12 125310" src="https://github.com/user-attachments/assets/407133e3-dd4b-459f-81e4-cbad3c8ef8e1" />
