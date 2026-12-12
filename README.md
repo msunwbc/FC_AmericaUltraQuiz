@@ -9,14 +9,14 @@ America Oudan Ultra Quiz Shijou Saidai no Tatakai <br />
 3.增加遊戲前半部份的自動存檔點，不必每次失敗都要從最初重玩。<br />
 4.增加連續作答三十題的機上問答部份的答案對錯音效。<br />
 5.降低遊戲後半部原本不合理的遇敵區<br />
-<img width="966" height="936" alt="螢幕擷取畫面 2026-12-12 130210" src="https://github.com/user-attachments/assets/bc0fb28c-6885-432e-8dff-11cc5cacaa6a" />
-<img width="1002" height="921" alt="螢幕擷取畫面 2026-12-12 125740" src="https://github.com/user-attachments/assets/6d230b9d-f8a5-4c9c-8e52-1d34f91ef171" />
-<img width="1007" height="927" alt="螢幕擷取畫面 2026-12-12 125720" src="https://github.com/user-attachments/assets/7a14ec77-cf66-40b9-9699-913cce7cae7a" />
-<img width="997" height="940" alt="螢幕擷取畫面 2026-12-12 125651" src="https://github.com/user-attachments/assets/30569965-bfaf-4748-9a60-f9a784919519" />
-<img width="1001" height="941" alt="螢幕擷取畫面 2026-12-12 125551" src="https://github.com/user-attachments/assets/0382b9be-4958-41a4-8357-0c24bf4c4892" />
-<img width="972" height="940" alt="螢幕擷取畫面 2026-12-12 125517" src="https://github.com/user-attachments/assets/ab1ff915-08e3-45ae-a0c7-c3c857b62b64" />
-<img width="991" height="927" alt="螢幕擷取畫面 2026-12-12 125310" src="https://github.com/user-attachments/assets/407133e3-dd4b-459f-81e4-cbad3c8ef8e1" />
-<img width="967" height="936" alt="螢幕擷取畫面 2026-12-12 125210" src="https://github.com/user-attachments/assets/9a426d8b-dd13-423e-83ff-665798fa3e0d" />
-<img width="972" height="920" alt="螢幕擷取畫面 2026-12-12 125450" src="https://github.com/user-attachments/assets/b559553d-8744-4e2c-ae55-5f40efc82cb1" />
-<img width="986" height="922" alt="螢幕擷取畫面 2026-12-12 125433" src="https://github.com/user-attachments/assets/e3de9c9c-af3e-48ba-95ee-c9cfd5c4d913" />
-<img width="972" height="897" alt="螢幕擷取畫面 2026-12-12 125415" src="https://github.com/user-attachments/assets/2494b66e-226a-4b4c-9967-1db639d63402" />
+<img width="300" height="240" alt="螢幕擷取畫面 2026-12-12 130210" src="https://github.com/user-attachments/assets/bc0fb28c-6885-432e-8dff-11cc5cacaa6a" />
+<img width="300" height="240" alt="螢幕擷取畫面 2026-12-12 125740" src="https://github.com/user-attachments/assets/6d230b9d-f8a5-4c9c-8e52-1d34f91ef171" />
+<img width="300" height="240" alt="螢幕擷取畫面 2026-12-12 125720" src="https://github.com/user-attachments/assets/7a14ec77-cf66-40b9-9699-913cce7cae7a" />
+<img width="300" height="240" alt="螢幕擷取畫面 2026-12-12 125651" src="https://github.com/user-attachments/assets/30569965-bfaf-4748-9a60-f9a784919519" />
+<img width="300" height="240" alt="螢幕擷取畫面 2026-12-12 125551" src="https://github.com/user-attachments/assets/0382b9be-4958-41a4-8357-0c24bf4c4892" />
+<img width="300" height="240" alt="螢幕擷取畫面 2026-12-12 125517" src="https://github.com/user-attachments/assets/ab1ff915-08e3-45ae-a0c7-c3c857b62b64" />
+<img width="300" height="240" alt="螢幕擷取畫面 2026-12-12 125310" src="https://github.com/user-attachments/assets/407133e3-dd4b-459f-81e4-cbad3c8ef8e1" />
+<img width="300" height="240" alt="螢幕擷取畫面 2026-12-12 125210" src="https://github.com/user-attachments/assets/9a426d8b-dd13-423e-83ff-665798fa3e0d" />
+<img width="300" height="240" alt="螢幕擷取畫面 2026-12-12 125450" src="https://github.com/user-attachments/assets/b559553d-8744-4e2c-ae55-5f40efc82cb1" />
+<img width="300" height="240" alt="螢幕擷取畫面 2026-12-12 125433" src="https://github.com/user-attachments/assets/e3de9c9c-af3e-48ba-95ee-c9cfd5c4d913" />
+<img width="300" height="240" alt="螢幕擷取畫面 2026-12-12 125415" src="https://github.com/user-attachments/assets/2494b66e-226a-4b4c-9967-1db639d63402" />
