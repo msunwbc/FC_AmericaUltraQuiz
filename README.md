@@ -8,7 +8,7 @@ America Oudan Ultra Quiz Shijou Saidai no Tatakai <br />
 2.把原本的密碼接關改成電池記錄。<br />
 3.增加遊戲前半部份的自動存檔點，不必每次失敗都要從最初重玩。<br />
 4.增加連續作答三十題的機上問答部份的答案對錯音效。<br />
-5.降低遊戲後半部原本不合理的遇敵區<br />
+5.降低遊戲後半部原本不合理的遇敵機率。<br />
 <img width="300" height="240" alt="螢幕擷取畫面 2026-12-12 130210" src="https://github.com/user-attachments/assets/bc0fb28c-6885-432e-8dff-11cc5cacaa6a" />
 <img width="300" height="240" alt="螢幕擷取畫面 2026-12-12 125740" src="https://github.com/user-attachments/assets/6d230b9d-f8a5-4c9c-8e52-1d34f91ef171" />
 <img width="300" height="240" alt="螢幕擷取畫面 2026-12-12 125720" src="https://github.com/user-attachments/assets/7a14ec77-cf66-40b9-9699-913cce7cae7a" />
@@ -24,4 +24,4 @@ America Oudan Ultra Quiz Shijou Saidai no Tatakai <br />
 <img width="600" height="480" alt="螢幕擷取畫面 2026-12-12 131516" src="https://github.com/user-attachments/assets/36b7716a-fa81-43ec-8cdc-8e9aa53f5880" />
 使用方式：
 請將模組更新bps檔，
-套用至你的原板America Oudan Ultra Quiz - Shijou Saidai no Tatakai (Japan).nes　ＲＯＭ中。
+套用至你的原版America Oudan Ultra Quiz - Shijou Saidai no Tatakai (Japan).nes　ＲＯＭ中。
